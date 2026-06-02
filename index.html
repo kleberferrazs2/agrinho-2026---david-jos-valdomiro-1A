@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="pt-BR" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroVerde Cana</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&amp;family=Source+Sans+3:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    .font-heading { font-family: 'Playfair Display', serif; }
+    .font-body { font-family: 'Source Sans 3', sans-serif; }
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+    .float { animation: float 3s ease-in-out infinite; }
+    @keyframes fadeUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+    .fade-up { animation: fadeUp 0.8s ease forwards; }
+    .fade-up-d1 { animation-delay: 0.2s; opacity:0; }
+    .fade-up-d2 { animation-delay: 0.4s; opacity:0; }
+    .fade-up-d3 { animation-delay: 0.6s; opacity:0; }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ <script src="/_sdk/telemetry_sdk.js"></script></head>
+ <body class="h-full font-body">
+  <div id="app" class="w-full h-full overflow-auto bg-gradient-to-b from-green-900 via-green-800 to-emerald-900 text-white"><!-- Nav -->
+   <nav class="w-full px-6 py-4 flex items-center justify-between backdrop-blur-sm bg-green-950/30 sticky top-0 z-50">
+    <div class="flex items-center gap-2"><i data-lucide="leaf" class="w-7 h-7 text-emerald-400"></i> <span id="nav-site-name" class="font-heading text-xl text-emerald-300">AgroVerde Cana</span>
+    </div>
+    <div class="hidden md:flex gap-6 text-sm font-semibold text-green-200"><a href="#sobre" class="hover:text-emerald-400 transition">Sobre</a> <a href="#producao" class="hover:text-emerald-400 transition">Produção</a> <a href="#sustentabilidade" class="hover:text-emerald-400 transition">Sustentabilidade</a> <a href="#dados" class="hover:text-emerald-400 transition">Dados</a>
+    </div>
+   </nav><!-- Hero -->
+   <section class="w-full px-6 py-20 md:py-32 flex flex-col items-center text-center relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 20% 50%, #34d399 0%, transparent 50%), radial-gradient(circle at 80% 30%, #10b981 0%, transparent 40%);"></div>
+    <div class="relative z-10 max-w-4xl">
+     <div class="float mb-6">
+      <svg width="80" height="80" viewbox="0 0 80 80" class="mx-auto"><circle cx="40" cy="40" r="38" fill="none" stroke="#34d399" stroke-width="2" /> <path d="M40 15 C30 25, 20 35, 25 50 C30 60, 35 65, 40 65 C45 65, 50 60, 55 50 C60 35, 50 25, 40 15Z" fill="#10b981" opacity="0.8" /> <line x1="40" y1="30" x2="40" y2="65" stroke="#065f46" stroke-width="2" />
+      </svg>
+     </div>
+     <h1 id="hero-title" class="font-heading text-4xl md:text-6xl lg:text-7xl mb-4 fade-up text-white leading-tight">Agro Forte, Futuro Sustentável</h1>
+     <p id="hero-subtitle" class="text-lg md:text-2xl text-emerald-200 fade-up fade-up-d1 max-w-2xl mx-auto">Equilíbrio entre produção de cana-de-açúcar e preservação do meio ambiente</p><a href="#sobre" class="inline-block mt-8 px-8 py-3 bg-emerald-500 hover:bg-emerald-400 text-green-950 font-bold rounded-full transition fade-up fade-up-d2">Saiba Mais</a>
+    </div>
+   </section><!-- Sobre -->
+   <section id="sobre" class="w-full px-6 py-16 max-w-6xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+     <div>
+      <h2 class="font-heading text-3xl md:text-4xl text-emerald-300 mb-4">Produção de Cana-de-Açúcar</h2>
+      <p class="text-green-100 leading-relaxed text-lg">O Brasil é o maior produtor mundial de cana-de-açúcar, responsável por mais de 40% da produção global. A cana é fonte de açúcar, etanol e bioenergia — pilares da economia sustentável.</p>
+      <p class="text-green-200 mt-4 leading-relaxed">Nosso compromisso é mostrar como a produção agrícola pode coexistir com a preservação ambiental, reduzindo emissões e protegendo ecossistemas.</p>
+     </div>
+     <div class="grid grid-cols-2 gap-4">
+      <div class="bg-green-800/50 backdrop-blur rounded-2xl p-6 text-center border border-emerald-600/30"><i data-lucide="droplets" class="w-10 h-10 text-emerald-400 mx-auto mb-3"></i>
+       <p class="text-2xl font-bold text-white">70%</p>
+       <p class="text-sm text-green-300">Menos água com irrigação inteligente</p>
+      </div>
+      <div class="bg-green-800/50 backdrop-blur rounded-2xl p-6 text-center border border-emerald-600/30"><i data-lucide="wind" class="w-10 h-10 text-emerald-400 mx-auto mb-3"></i>
+       <p class="text-2xl font-bold text-white">89%</p>
+       <p class="text-sm text-green-300">Energia limpa do bagaço</p>
+      </div>
+      <div class="bg-green-800/50 backdrop-blur rounded-2xl p-6 text-center border border-emerald-600/30"><i data-lucide="sprout" class="w-10 h-10 text-emerald-400 mx-auto mb-3"></i>
+       <p class="text-2xl font-bold text-white">2M ha</p>
+       <p class="text-sm text-green-300">Áreas de preservação mantidas</p>
+      </div>
+      <div class="bg-green-800/50 backdrop-blur rounded-2xl p-6 text-center border border-emerald-600/30"><i data-lucide="recycle" class="w-10 h-10 text-emerald-400 mx-auto mb-3"></i>
+       <p class="text-2xl font-bold text-white">100%</p>
+       <p class="text-sm text-green-300">Reaproveitamento de resíduos</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Produção -->
+   <section id="producao" class="w-full px-6 py-16 bg-green-950/40">
+    <div class="max-w-6xl mx-auto">
+     <h2 class="font-heading text-3xl md:text-4xl text-center text-emerald-300 mb-12">Ciclo da Produção Sustentável</h2>
+     <div class="grid md:grid-cols-4 gap-6">
+      <div class="bg-gradient-to-b from-green-800/60 to-green-900/60 rounded-2xl p-6 text-center border border-emerald-700/40 hover:border-emerald-400/60 transition">
+       <div class="w-14 h-14 bg-emerald-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i data-lucide="sun" class="w-7 h-7 text-emerald-400"></i>
+       </div>
+       <h3 class="font-bold text-lg mb-2">Plantio</h3>
+       <p class="text-sm text-green-300">Variedades adaptadas ao clima com menor impacto no solo</p>
+      </div>
+      <div class="bg-gradient-to-b from-green-800/60 to-green-900/60 rounded-2xl p-6 text-center border border-emerald-700/40 hover:border-emerald-400/60 transition">
+       <div class="w-14 h-14 bg-emerald-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i data-lucide="cloud-rain" class="w-7 h-7 text-emerald-400"></i>
+       </div>
+       <h3 class="font-bold text-lg mb-2">Cultivo</h3>
+       <p class="text-sm text-green-300">Manejo integrado de pragas e irrigação por gotejamento</p>
+      </div>
+      <div class="bg-gradient-to-b from-green-800/60 to-green-900/60 rounded-2xl p-6 text-center border border-emerald-700/40 hover:border-emerald-400/60 transition">
+       <div class="w-14 h-14 bg-emerald-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i data-lucide="truck" class="w-7 h-7 text-emerald-400"></i>
+       </div>
+       <h3 class="font-bold text-lg mb-2">Colheita</h3>
+       <p class="text-sm text-green-300">Mecanização sem queimadas, preservando a qualidade do ar</p>
+      </div>
+      <div class="bg-gradient-to-b from-green-800/60 to-green-900/60 rounded-2xl p-6 text-center border border-emerald-700/40 hover:border-emerald-400/60 transition">
+       <div class="w-14 h-14 bg-emerald-500/20 rounded-full flex items-center justify-center mx-auto mb-4"><i data-lucide="factory" class="w-7 h-7 text-emerald-400"></i>
+       </div>
+       <h3 class="font-bold text-lg mb-2">Processamento</h3>
+       <p class="text-sm text-green-300">Cogeração de energia e zero desperdício industrial</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Sustentabilidade -->
+   <section id="sustentabilidade" class="w-full px-6 py-16 max-w-6xl mx-auto">
+    <h2 class="font-heading text-3xl md:text-4xl text-center text-emerald-300 mb-12">Poluição vs. Meio Ambiente</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+     <div class="bg-red-900/20 border border-red-500/30 rounded-2xl p-8">
+      <div class="flex items-center gap-3 mb-4"><i data-lucide="alert-triangle" class="w-6 h-6 text-red-400"></i>
+       <h3 class="font-bold text-xl text-red-300">Desafios da Poluição</h3>
+      </div>
+      <ul class="space-y-3 text-green-100">
+       <li class="flex items-start gap-2"><span class="text-red-400 mt-1">•</span>Queimadas liberam CO₂ e material particulado</li>
+       <li class="flex items-start gap-2"><span class="text-red-400 mt-1">•</span>Uso excessivo de agrotóxicos contamina rios</li>
+       <li class="flex items-start gap-2"><span class="text-red-400 mt-1">•</span>Monocultura degrada biodiversidade local</li>
+       <li class="flex items-start gap-2"><span class="text-red-400 mt-1">•</span>Compactação do solo por máquinas pesadas</li>
+      </ul>
+     </div>
+     <div class="bg-emerald-900/20 border border-emerald-500/30 rounded-2xl p-8">
+      <div class="flex items-center gap-3 mb-4"><i data-lucide="shield-check" class="w-6 h-6 text-emerald-400"></i>
+       <h3 class="font-bold text-xl text-emerald-300">Soluções Sustentáveis</h3>
+      </div>
+      <ul class="space-y-3 text-green-100">
+       <li class="flex items-start gap-2"><span class="text-emerald-400 mt-1">•</span>Colheita mecanizada elimina queimadas</li>
+       <li class="flex items-start gap-2"><span class="text-emerald-400 mt-1">•</span>Controle biológico substitui pesticidas</li>
+       <li class="flex items-start gap-2"><span class="text-emerald-400 mt-1">•</span>Corredores ecológicos entre plantações</li>
+       <li class="flex items-start gap-2"><span class="text-emerald-400 mt-1">•</span>Plantio direto e rotação de culturas</li>
+      </ul>
+     </div>
+    </div>
+   </section><!-- Dados -->
+   <section id="dados" class="w-full px-6 py-16 bg-green-950/40">
+    <div class="max-w-4xl mx-auto text-center">
+     <h2 class="font-heading text-3xl md:text-4xl text-emerald-300 mb-12">Impacto em Números</h2>
+     <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      <div>
+       <p class="text-3xl md:text-4xl font-bold text-white">620M</p>
+       <p class="text-sm text-green-300 mt-1">Toneladas/ano produzidas</p>
+      </div>
+      <div>
+       <p class="text-3xl md:text-4xl font-bold text-white">30B</p>
+       <p class="text-sm text-green-300 mt-1">Litros de etanol/ano</p>
+      </div>
+      <div>
+       <p class="text-3xl md:text-4xl font-bold text-white">-52%</p>
+       <p class="text-sm text-green-300 mt-1">Emissões CO₂ vs gasolina</p>
+      </div>
+      <div>
+       <p class="text-3xl md:text-4xl font-bold text-white">10M</p>
+       <p class="text-sm text-green-300 mt-1">Empregos diretos</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- CTA Nome do Site -->
+   <section class="w-full px-6 py-16 max-w-3xl mx-auto text-center">
+    <h2 class="font-heading text-3xl text-emerald-300 mb-4">Crie o Nome do Seu Projeto</h2>
+    <p class="text-green-200 mb-8">Personalize o nome deste site no painel de edição à direita e compartilhe sua visão de um agro sustentável.</p>
+    <div class="bg-green-800/40 border border-emerald-500/30 rounded-2xl p-8">
+     <p class="text-green-300 text-sm mb-2">Nome atual do site:</p>
+     <p id="display-site-name" class="font-heading text-3xl text-emerald-300">AgroVerde Cana</p>
+    </div>
+   </section><!-- Footer -->
+   <footer class="w-full px-6 py-8 border-t border-green-700/50 text-center text-green-400 text-sm">
+    <p>🌱 Agro Forte, Futuro Sustentável — Equilíbrio entre produção e meio ambiente</p>
+   </footer>
+  </div>
+  <script>
+  const defaultConfig = {
+    site_name: 'AgroVerde Cana',
+    hero_title: 'Agro Forte, Futuro Sustentável',
+    hero_subtitle: 'Equilíbrio entre produção de cana-de-açúcar e preservação do meio ambiente',
+    background_color: '#064e3b',
+    surface_color: '#065f46',
+    text_color: '#ffffff',
+    primary_action_color: '#10b981',
+    secondary_action_color: '#6ee7b7',
+    font_family: 'Playfair Display',
+    font_size: 16
+  };
+
+  async function onConfigChange(config) {
+    const siteName = config.site_name || defaultConfig.site_name;
+    const heroTitle = config.hero_title || defaultConfig.hero_title;
+    const heroSubtitle = config.hero_subtitle || defaultConfig.hero_subtitle;
+    const bg = config.background_color || defaultConfig.background_color;
+    const surface = config.surface_color || defaultConfig.surface_color;
+    const textColor = config.text_color || defaultConfig.text_color;
+    const primary = config.primary_action_color || defaultConfig.primary_action_color;
+    const secondary = config.secondary_action_color || defaultConfig.secondary_action_color;
+    const font = config.font_family || defaultConfig.font_family;
+    const fontSize = config.font_size || defaultConfig.font_size;
+
+    document.getElementById('nav-site-name').textContent = siteName;
+    document.getElementById('hero-title').textContent = heroTitle;
+    document.getElementById('hero-subtitle').textContent = heroSubtitle;
+    document.getElementById('display-site-name').textContent = siteName;
+
+    const app = document.getElementById('app');
+    app.style.background = `linear-gradient(to bottom, ${bg}, ${surface}, ${bg})`;
+    app.style.color = textColor;
+
+    document.querySelectorAll('.font-heading').forEach(el => {
+      el.style.fontFamily = `${font}, serif`;
+    });
+
+    const baseSize = fontSize;
+    document.getElementById('hero-title').style.fontSize = `${baseSize * 3}px`;
+    document.getElementById('hero-subtitle').style.fontSize = `${baseSize * 1.4}px`;
+  }
+
+  window.elementSdk.init({
+    defaultConfig,
+    onConfigChange,
+    mapToCapabilities: (config) => ({
+      recolorables: [
+        { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+        { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
+        { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+        { get: () => config.primary_action_color || defaultConfig.primary_action_color, set: (v) => { config.primary_action_color = v; window.elementSdk.setConfig({ primary_action_color: v }); } },
+        { get: () => config.secondary_action_color || defaultConfig.secondary_action_color, set: (v) => { config.secondary_action_color = v; window.elementSdk.setConfig({ secondary_action_color: v }); } }
+      ],
+      borderables: [],
+      fontEditable: {
+        get: () => config.font_family || defaultConfig.font_family,
+        set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); }
+      },
+      fontSizeable: {
+        get: () => config.font_size || defaultConfig.font_size,
+        set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); }
+      }
+    }),
+    mapToEditPanelValues: (config) => new Map([
+      ['site_name', config.site_name || defaultConfig.site_name],
+      ['hero_title', config.hero_title || defaultConfig.hero_title],
+      ['hero_subtitle', config.hero_subtitle || defaultConfig.hero_subtitle]
+    ])
+  });
+
+  lucide.createIcons();
+</script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a05725fa18b41ea0',t:'MTc4MDQxMDU0Ng=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
